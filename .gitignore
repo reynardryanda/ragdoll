@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py,cover
+.Python
+*.so
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+
+# FastAPI / backend runtime data
+backend/storage/chroma/
+backend/storage/*.db
+backend/storage/*.sqlite
+backend/storage/*.sqlite3
+
+# Environment & secrets
+.env
+.env.*
+
+# IDEs & editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Tests & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Next.js / frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.eslintcache
+frontend/package-lock.json
+
+# Logs
+*.log
+logs/
+
+# Notebooks
+.ipynb_checkpoints/
+

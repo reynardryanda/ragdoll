@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+chromadb
+beautifulsoup4
+tqdm
+ipykernel
+unstructured
+sentence-transformers
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic-settings
