@@ -1,6 +1,8 @@
 # RAG Documentation Assistant
 
-A full-stack documentation assistant that ingests website content, stores embeddings with Chroma, and serves a ChatGPT-style UI to query the ingested knowledge. The backend is powered by FastAPI + LangChain + Ollama, while the frontend uses Next.js with Material UI.
+Automated **RAG** Pipeline for Technical **Do**cumentation Retrieval using **LL**M (Ragdoll) is a full-stack documentation assistant that ingests website content, stores embeddings with Chroma, and serves a ChatGPT-style UI to query the ingested knowledge. The backend is powered by FastAPI + LangChain + Ollama, while the frontend uses Next.js with Material UI.
+
+This project is currently in the prototype stage.
 
 ## Features
 
